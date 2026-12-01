@@ -45,7 +45,7 @@ https://docs.google.com/drawings/d/1KdSMfisJHSOCmnhWZA1Yf9HYNbidoKUdF6Uc06t3BdI/
 - Started writing code for instructions that I instantly understood.
 
 ### W10
-
+<img width="518" height="449" alt="Screenshot 2026-11-30 175745" src="https://github.com/user-attachments/assets/674f63ab-c32a-4dfd-9ec5-bf5eae8749bc" />
 
 ## Open-Source Assets
 ### W1
