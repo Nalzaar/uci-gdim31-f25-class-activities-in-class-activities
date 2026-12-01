@@ -44,6 +44,9 @@ https://docs.google.com/drawings/d/1KdSMfisJHSOCmnhWZA1Yf9HYNbidoKUdF6Uc06t3BdI/
 - Worked on setting up a basic environment.
 - Started writing code for instructions that I instantly understood.
 
+### W10
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
