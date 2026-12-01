@@ -47,6 +47,8 @@ https://docs.google.com/drawings/d/1KdSMfisJHSOCmnhWZA1Yf9HYNbidoKUdF6Uc06t3BdI/
 ### W10
 <img width="518" height="449" alt="Screenshot 2026-11-30 175745" src="https://github.com/user-attachments/assets/674f63ab-c32a-4dfd-9ec5-bf5eae8749bc" />
 
+Was working on the things I didn't complete for Milestone 1. Managed to get the kicks to display force, but there are still some issues tied to them. Also got the UI for the required items up, just couldn't get the check to work just yet.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
